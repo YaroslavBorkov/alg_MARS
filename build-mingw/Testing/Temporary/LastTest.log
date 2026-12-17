@@ -1,0 +1,19 @@
+Start testing: Dec 18 00:57 RTZ 2 (зима)
+----------------------------------------------------------
+1/1 Testing: mars_tests
+1/1 Test: mars_tests
+Command: "D:/HSE/KOSI/Mars/build-mingw/mars.exe" "--test"
+Directory: D:/HSE/KOSI/Mars/build-mingw
+"mars_tests" start time: Dec 18 00:57 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+РџСЂРѕРІРµСЂРѕРє РїСЂРѕР№РґРµРЅРѕ 347 РёР· 347
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"mars_tests" end time: Dec 18 00:57 RTZ 2 (зима)
+"mars_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 18 00:57 RTZ 2 (зима)

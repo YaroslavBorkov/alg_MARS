@@ -1,0 +1,4 @@
+D:/HSE/KOSI/Mars/build-mingw/CMakeFiles/mars.dir
+D:/HSE/KOSI/Mars/build-mingw/CMakeFiles/test.dir
+D:/HSE/KOSI/Mars/build-mingw/CMakeFiles/edit_cache.dir
+D:/HSE/KOSI/Mars/build-mingw/CMakeFiles/rebuild_cache.dir
